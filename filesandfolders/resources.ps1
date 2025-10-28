@@ -1,0 +1,1 @@
+New-AzResourceGroup -Name "rg1" -Location "East US"
